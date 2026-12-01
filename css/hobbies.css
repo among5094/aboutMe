@@ -1,0 +1,82 @@
+#hobbies {
+    background-color: #95EB9D;
+    color: #333333;
+}
+
+
+.hobbies-container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* 내가 좋아하는 것들... << 이 부분 글씨*/
+.hobbies-title {
+    font-family: "Malgun Gothic", sans-serif;
+    font-size: 32px;
+    font-style: italic;
+    font-weight: bold;
+    color: #2f2f2f;
+    margin-bottom: 60px;
+
+    /* 다른 요소의 배치에 영향을 주지 않고 현재 요소를 위로 70px 이동 */
+    transform: translateY(-70px); 
+}
+
+.hobbies-list {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hobby-card {
+    width: 200px;
+}
+
+.hobby-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 18px;
+    transition: transform 0.3s ease;
+}
+
+.hobby-card img:hover {
+    transform: scale(1.05);
+}
+
+/* 하단 인용문 부분*/
+.hobby-card p {
+    font-family: "Malgun Gothic", sans-serif;
+    font-size: 15px;
+    font-style: italic;
+    color: #333;
+    line-height: 1.5;
+}
+
+.hobbies-quote {
+    margin-top: 100px;
+    text-align: center;
+    font-family: "Malgun Gothic", sans-serif;
+    color: #666666;
+}
+
+.quote-text {
+    font-size: 15px;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    word-break: keep-all;
+}
+
+.quote-source {
+    font-size: 12px;
+    font-weight: 400;
+    font-style: italic;
+    color: #707070;
+    margin-top: 12px;
+}

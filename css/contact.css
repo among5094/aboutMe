@@ -1,0 +1,77 @@
+/* =========================
+   Contact 화면 디자인 
+   ========================= */
+
+#contact {
+  background-color: #A7DAFF;
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+}
+
+/* 제목 */
+.contact-title {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  font-weight: bold;
+  font-style: italic;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* 이미지 */
+.contact-image {
+  width: 360px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 24px;
+  padding: 6px;
+  background-color: white;
+  margin-bottom: 35px;
+}
+
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+
+/* 연락처 카드 */
+.contact-card {
+  width: 260px;
+  min-height: 95px;
+  background-color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  color: #222;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.12);
+}
+
+.contact-label {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.contact-value {
+  display: block;
+  font-size: 15px;
+  word-break: break-all;
+  line-height: 1.5;
+}
+

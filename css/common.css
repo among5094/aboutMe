@@ -1,0 +1,104 @@
+/* 배경색, 글씨체, 사진 크기, 여백 등 디자인 */
+
+
+/* 전체 페이지 기본 설정 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 각 콘텐츠 영역의 공통 설정
+글자가 가운데로 올 수 있게 */
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px 40px;
+    box-sizing: border-box;
+}
+
+/* 부드러운 스크롤 */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 전체 배경 및 글씨 */
+body {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    font-family: Arial, sans-serif;
+}
+
+/* 상단 네이게이션 메뉴바 */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 40px 0;
+    background-color: white;
+    z-index: 100;
+}
+
+/* 메뉴 배치 */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+/* 메뉴 글씨 스타일 */
+nav a {
+    color: #333333;
+    font-size: 26px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/* 마우스를 올렸을 때 */
+nav a:hover {
+    color: #c1d0bd; /* 마우스 올릴 때 메뉴 글씨 색상 변경 */
+}
+
+
+#home {
+    background-color: #FFF492;
+}
+
+
+#hobbies {
+    background-color: #95EB9D;
+    color: #4e5a56;
+}
+
+#contact {
+    background-color: #A7DAFF;
+    color: white;
+}
+
+#projects {
+    background-color: #EB867D;
+}
+
+#gallery {
+    background-color: #E4A6FF;
+    color: #4e5a56;
+}
+
+/* 모바일 화면 설정 */
+@media (max-width: 600px) {
+    nav {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+}
+

@@ -1,0 +1,86 @@
+
+/* 메인 화면 */
+#home {
+    background-color: #FFF492;
+    text-align: center;
+    gap: 20px;
+}
+
+/* 환영 문구 */
+#home .welcome-text {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #82784c;
+    margin-bottom: 5px;
+}
+
+/* 프로필 사진 테두리 */
+#home .profile-frame {
+    padding: 6px;
+    border: 1px solid #bdb078;
+    border-radius: 32px;
+}
+
+/* 프로필 사진 */
+#home .profile-img {
+    width: 250px;
+    height: auto;
+    max-width: 75vw;
+    border-radius: 25px;
+    display: block;
+}
+
+/* 이름 */
+#home h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* 전공 */
+#home .major {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* 자기소개 */
+#home .intro-text {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* 좌우명 */
+#home .motto {
+    margin-top: 15px;
+}
+
+#home .motto-en {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+#home .motto-ko {
+    font-size: 15px;
+    color: #666666;
+    margin-top: 8px;
+}
+
+/* 스크롤 화살표 */
+#home .scroll-down {
+    font-size: 35px;
+    color: #333333;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home .motto-en {
+        font-size: 18px;
+    }
+}
