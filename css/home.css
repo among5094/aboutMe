@@ -40,20 +40,11 @@
 
 /* 전공 */
 #home .major {
-    font-size: 22px;
+    font-size: 20px;
     margin-bottom: 15px;
 }
 
 /* 자기소개 */
-#home .intro-text {
-    font-size: 17px;
-    line-height: 1.8;
-}
-
-/* 좌우명 */
-#home .motto {
-    margin-top: 15px;
-}
 
 #home .motto-en {
     font-family: Georgia, serif;
@@ -83,4 +74,80 @@
     #home .motto-en {
         font-size: 18px;
     }
+}
+
+
+/* 학과 */
+.major-section {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.major-title {
+  font-size: 12px;
+  letter-spacing: 5px;
+  color: #81734d;
+  margin-bottom: 12px;
+}
+
+.major-name {
+  font-size: 14px;
+  color: #4b4634;
+  letter-spacing: 0.5px;
+  line-height: 1.8;
+}
+
+
+/* 기술 스택 */
+.tech-stack-section {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.tech-stack-title {
+  font-size: 12px;
+  letter-spacing: 5px;
+  color: #81734d;
+  margin-bottom: 12px;
+}
+
+.tech-stack-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px 8px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.tech-stack-list span {
+  display: inline-block;
+  padding: 6px 14px;
+  background-color: #fffad6;
+  border: 1px solid #d8cfaa;
+  border-radius: 999px;
+  font-size: 13px;
+  color: #4b4634;
+  box-shadow: none;
+}
+
+
+/* Interests */
+.interest-section {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.interest-title {
+  font-size: 12px;
+  letter-spacing: 5px;
+  color: #81734d;
+  margin-bottom: 12px;
+}
+
+.interest-list {
+  font-size: 14px;
+  color: #4b4634;
+  letter-spacing: 0.5px;
+  line-height: 1.8;
 }
