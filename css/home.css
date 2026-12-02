@@ -14,16 +14,9 @@
     margin-bottom: 5px;
 }
 
-/* 프로필 사진 테두리 */
-#home .profile-frame {
-    padding: 6px;
-    border: 1px solid #bdb078;
-    border-radius: 32px;
-}
-
 /* 프로필 사진 */
 #home .profile-img {
-    width: 250px;
+    width: 260px;
     height: auto;
     max-width: 75vw;
     border-radius: 25px;
@@ -33,7 +26,7 @@
 /* 이름 */
 #home h1 {
     font-family: Georgia, serif;
-    font-size: 42px;
+    font-size: 38px;
     font-style: italic;
     margin-bottom: 10px;
 }
